@@ -1,16 +1,24 @@
-## Hi there 👋
+# ELUS The Kindgenius
 
-<!--
-**KindgeniusGitHub/KindgeniusGitHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bronx based audio engineer, producer, and creative entrepreneur, working professionally since 1997.
 
-Here are some ideas to get you started:
+## What I do
+- Recording, mixing, and mastering for Hip-Hop, R&B, and independent artists
+- Vocal production and audio repair with Pro Tools and iZotope RX
+- Audio post-production, dialogue cleanup, and delivery to streaming and broadcast standards
+- Artist development and music business services through ELUS Artist Advantage
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected credits and recognition
+- Recorded Brucie B's vocals for "The Definition" on Nas' King's Disease
+- Engineer of the Year, All Star Music Awards, 2021
+- Co-owner, FMR Studios, Bronx, NY, since 1997
+- Founding member of Bronx hip hop group TRIBORO
+- Manager of Bronx R&B artist B. Ankha
+
+## Current builds
+- Audio plugins and virtual instruments for Hip-Hop, R&B, and Neo-Soul production
+- Tools for independent artists and engineers
+
+## Links
+- https://www.signmycheck.com
+- https://www.linkedin.com/in/malik-sinclair-49251367
